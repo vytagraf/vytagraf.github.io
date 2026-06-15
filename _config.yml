@@ -1,0 +1,23 @@
+# Site configuration for vytagraf.dev — the developer reference-docs home.
+title: Vytagraf
+description: >-
+  The index of meaning over your distributed life — an open-source personal
+  memory store for a fleet of AI agents.
+url: https://vytagraf.dev
+
+# Where the front door points developers (used in the layout + landing page).
+github_org: https://github.com/vytagraf
+github_repo: https://github.com/vytagraf/vytagraf
+
+# We ship our own minimal layout + CSS; no theme, no plugins.
+theme: null
+plugins: []
+
+# Keep dev/build files out of the published site.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - scripts/
+  - vendor/
+  - .bundle/

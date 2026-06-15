@@ -1,0 +1,10 @@
+# Jekyll build output and caches
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# Bundler / local gems (GitHub Pages resolves its own versions)
+vendor/
+.bundle/
+Gemfile.lock
